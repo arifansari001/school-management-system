@@ -30,7 +30,7 @@ Frontend UI: HTML5, Tailwind CSS, JavaScript (ES6+), Lucide Icons
 
 Clone the repository:
 
-git clone https://github.com/your-username/EduCore-SMS.git
+git clone https://github.com/arifansari001/EduCore-SMS.git
 cd EduCore-SMS
 
 
