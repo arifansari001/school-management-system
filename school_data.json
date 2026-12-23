@@ -1,0 +1,38 @@
+{
+    "students": [
+        {
+            "name": "Arif ansari",
+            "age": 20,
+            "email": "arif@123gmail.com",
+            "roll_no": 30,
+            "grades": {
+                "D.E": 99.9,
+                "cyber security": 100.0,
+                "python": 95.0
+            }
+        },
+        {
+            "name": "Mohammad shoaib",
+            "age": 20,
+            "email": "mds@134gmail.com",
+            "roll_no": 1,
+            "grades": {}
+        }
+    ],
+    "teachers": [
+        {
+            "name": "Mohammad Imran",
+            "age": 45,
+            "email": "mdi123@gmail.com",
+            "emp_id": 8899,
+            "subject": "D.E"
+        },
+        {
+            "name": "Ankita Agrawal",
+            "age": 44,
+            "email": "aagw@gmail.com",
+            "emp_id": 8989,
+            "subject": "python"
+        }
+    ]
+}
